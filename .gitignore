@@ -1,0 +1,66 @@
+# ==========================================
+# Learning Engineering Solutions
+# Enterprise IT Home Lab
+# ==========================================
+
+# VMware virtual machine files
+*.vmx
+*.vmdk
+*.nvram
+*.vmem
+*.vmsn
+*.vmsd
+*.vmss
+*.vmxf
+*.vmpl
+*.lck
+
+# Other virtual disk formats
+*.vdi
+*.vhd
+*.vhdx
+*.qcow2
+
+# Operating system installation media
+*.iso
+*.img
+
+# Virtual machine directories
+VirtualMachines/
+
+# Backups and recovery files
+Backups/
+*.bak
+*.backup
+
+# Credentials and sensitive information
+.env
+.env.*
+credentials/
+secrets/
+*.pem
+*.key
+*.pfx
+*.p12
+*.kdbx
+credentials.json
+secrets.json
+
+# Infrastructure state files
+*.tfstate
+*.tfstate.*
+.terraform/
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+
+# Operating system files
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# IDE and editor settings
+.vscode/
+.idea/
