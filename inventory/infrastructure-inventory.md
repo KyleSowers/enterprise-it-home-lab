@@ -234,3 +234,133 @@ Sensitive asset information, including physical device serial numbers, product k
 | Document Status | Initial Asset Inventory Baseline |
 | Implementation Status | Planning and Design |
 | Validation Status | Pending |
+
+## Deployed Infrastructure Records
+
+
+
+### LES-DC01 — Primary Domain Controller
+
+#### Asset Information
+
+| Property | Value |
+|---|---|
+| Asset ID | LES-DC01 |
+| Asset Type | Virtual Server |
+| Organization | Learning Engineering Solutions |
+| Responsible Department | Information Technology |
+| Environment | Enterprise Home Lab |
+| Implementation Phase | Phase 1 |
+| Deployment Date | December 24, 2026 |
+| Operational Status | Operational with documented limitations |
+| Criticality | Critical |
+
+#### Hardware and Virtualization
+
+| Component | Configuration |
+|---|---|
+| Hypervisor | VMware Workstation Pro |
+| Operating System | Windows Server 2022 Standard Evaluation |
+| CPU Allocation | 2 vCPUs |
+| Memory Allocation | 4 GiB |
+| Virtual Disk Capacity | 80 GiB |
+| Disk Provisioning | Dynamically allocated |
+| Virtual Storage Controller | NVMe |
+| Firmware | UEFI |
+| Secure Boot | Enabled |
+| VMware Tools | Installed |
+| Evaluation Expiration | June 21, 2027 |
+
+#### Network Configuration
+
+| Property | Value |
+|---|---|
+| Network Segment | LES-SRV |
+| VMware Network | VMnet3 |
+| Network Adapter | Ethernet0 |
+| IPv4 Address | 10.50.20.10 |
+| Prefix Length | /24 |
+| Subnet Mask | 255.255.255.0 |
+| Default Gateway | Not configured |
+| IPv4 DNS Server | 10.50.20.10 |
+| IPv6 DNS Server | ::1 |
+| Address Assignment | Static |
+| Network Profile | DomainAuthenticated |
+| Internet Access | Isolated |
+
+#### Installed Server Roles
+
+| Role | Status |
+|---|---|
+| Active Directory Domain Services | Operational |
+| DNS Server | Operational |
+| Global Catalog | Operational |
+
+#### Active Directory Configuration
+
+| Property | Value |
+|---|---|
+| Forest | les.example.test |
+| Domain | les.example.test |
+| NetBIOS Name | LES |
+| FQDN | LES-DC01.les.example.test |
+| Forest Functional Level | Windows Server 2016 |
+| Domain Functional Level | Windows Server 2016 |
+| Active Directory Site | Default-First-Site-Name |
+| FSMO Roles | All five assigned |
+| Domain Controller Type | Writable |
+
+#### Operational Resource Baseline
+
+Recorded December 24, 2026.
+
+| Resource | Capacity | Utilization |
+|---|---|---|
+| CPU | 2 vCPUs | 2% |
+| Memory | 4 GiB | 41.81% |
+| System Volume | 79.37 GiB | 25.03% |
+| Available Memory | 2.33 GiB | N/A |
+| Available Storage | 59.50 GiB | N/A |
+
+Resource utilization represents a point-in-time measurement.
+
+#### Security and Health Status
+
+| Component | Status |
+|---|---|
+| Microsoft Defender Antivirus | Enabled |
+| Real-Time Protection | Enabled |
+| Windows Firewall | Enabled |
+| Essential Services | Running |
+| DNS Diagnostics | Passed |
+| SYSVOL | Available |
+| NETLOGON | Available |
+| WinRM Kerberos Authentication | Passed |
+| DFS Replication State | Normal |
+| DCDiag DFSREvent | Failed due to recorded startup errors |
+| Storage Health | Healthy |
+
+#### Outstanding Maintenance Items
+
+| ID | Description | Status |
+|---|---|---|
+| MNT-DC01-001 | Monitor recurring DFS Replication startup errors | Open |
+| MNT-DC01-002 | Monitor WinRM startup registration warnings | Open |
+| MNT-DC01-003 | Monitor domain network identification persistence | Open |
+| MNT-DC01-004 | Establish authoritative NTP synchronization | Deferred — Phase 2 |
+| MNT-DC01-005 | Establish controlled patching connectivity | Deferred — Phase 2 |
+| MNT-DC01-006 | Implement LDAP security hardening | Deferred — Phase 5 |
+| MNT-DC01-007 | Evaluate VBS and Credential Guard | Deferred — Phase 5 |
+| MNT-DC01-008 | Establish domain controller redundancy | Deferred — Phase 8 |
+| MNT-DC01-009 | Implement system state backup and recovery | Deferred — Phase 8 |
+| MNT-DC01-010 | Monitor Windows Server evaluation expiration | Open |
+
+#### Related Documentation
+
+- [Domain Controller Deployment](../docs/domain-controller-deployment.md)
+- [Network Architecture](../docs/network-architecture.md)
+- [Infrastructure Requirements](../docs/requirements.md)
+- [Naming Conventions](../standards/naming-conventions.md)
+- [Storage and Virtualization Standards](../standards/storage-and-virtualization-standards.md)
+
+**Last Updated:** December 24, 2026
