@@ -218,7 +218,7 @@ The following information will be excluded from version control:
 | FSMO role validation | Complete |
 | Domain controller troubleshooting | Complete with outstanding maintenance items |
 | Operational baseline assessment | Complete |
-| Organizational unit hierarchy | Pending |
+| Organizational unit hierarchy | Complete |
 | Departmental security groups | Pending |
 | Administrative account separation | Pending |
 | Windows client deployment | Pending |
@@ -253,6 +253,8 @@ The following information will be excluded from version control:
 - [Network Architecture](docs/network-architecture.md)
 - [Naming Conventions](standards/naming-conventions.md)
 - [Storage and Virtualization Standards](standards/storage-and-virtualization-standards.md)
+- [Active Directory OU Implementation](docs/active-directory-ou-implementation.md)
+- [OU Deployment PowerShell Script](scripts/New-LESOrganizationalUnits.ps1)
 
 ### Outstanding Operational Considerations
 
@@ -278,7 +280,7 @@ Detailed troubleshooting findings, corrective actions, validation results and re
 - [x] Deploy Active Directory-integrated DNS.
 - [x] Validate all five FSMO role assignments.
 - [x] Establish the domain controller operational baseline.
-- [ ] Establish the Active Directory organizational unit hierarchy.
+- [x] Establish the Active Directory organizational unit hierarchy.
 - [ ] Create departmental security groups.
 - [ ] Establish administrative account separation.
 - [ ] Create representative employee accounts.
@@ -300,16 +302,10 @@ Detailed troubleshooting findings, corrective actions, validation results and re
 
 ## Next Implementation Activities
 
-### Phase 1 — Active Directory Organizational Structure
+### Phase 1 — Departmental Security Groups
 
-The next implementation milestone will establish the logical directory structure for Learning Engineering Solutions.
-
-Planned activities include:
-
-- Design and implement the organizational unit hierarchy.
-- Establish departmental user and workstation organizational units.
-- Create departmental security groups.
-- Separate standard and privileged administrative accounts.
-- Implement representative employee accounts.
-- Prepare the environment for workstation domain membership.
-- Establish the foundation for centralized Group Policy management.
+- Establish departmental global security groups.
+- Understand Active Directory security group scopes.
+- Implement the foundation for AGDLP access management.
+- Prepare for role-based access control.
+- Establish administrative account separation.
