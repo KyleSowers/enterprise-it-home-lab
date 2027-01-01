@@ -219,8 +219,8 @@ The following information will be excluded from version control:
 | Domain controller troubleshooting | Complete with outstanding maintenance items |
 | Operational baseline assessment | Complete |
 | Organizational unit hierarchy | Complete |
-| Departmental security groups | Pending |
-| Administrative account separation | Pending |
+| Departmental security groups | Complete |
+| Administrative account separation | Complete |
 | Windows client deployment | Pending |
 | Domain membership and authentication | Pending |
 | Initial Group Policy implementation | Pending |
@@ -255,6 +255,8 @@ The following information will be excluded from version control:
 - [Storage and Virtualization Standards](standards/storage-and-virtualization-standards.md)
 - [Active Directory OU Implementation](docs/active-directory-ou-implementation.md)
 - [OU Deployment PowerShell Script](scripts/New-LESOrganizationalUnits.ps1)
+- [Active Directory Identity Management](docs/active-directory-identity-management.md)
+- [Security Group Deployment PowerShell Script](scripts/New-LESSecurityGroups.ps1)
 
 ### Outstanding Operational Considerations
 
@@ -281,8 +283,8 @@ Detailed troubleshooting findings, corrective actions, validation results and re
 - [x] Validate all five FSMO role assignments.
 - [x] Establish the domain controller operational baseline.
 - [x] Establish the Active Directory organizational unit hierarchy.
-- [ ] Create departmental security groups.
-- [ ] Establish administrative account separation.
+- [x] Create departmental security groups.
+- [x] Establish administrative account separation.
 - [ ] Create representative employee accounts.
 - [ ] Deploy the initial Windows client workstation.
 - [ ] Validate workstation domain membership and authentication.
@@ -302,10 +304,11 @@ Detailed troubleshooting findings, corrective actions, validation results and re
 
 ## Next Implementation Activities
 
-### Phase 1 — Departmental Security Groups
+### Phase 1 — Employee Account Provisioning
 
-- Establish departmental global security groups.
-- Understand Active Directory security group scopes.
-- Implement the foundation for AGDLP access management.
-- Prepare for role-based access control.
-- Establish administrative account separation.
+- Establish representative departmental employee accounts.
+- Implement CSV-based account provisioning.
+- Automate departmental OU placement.
+- Assign departmental security group memberships.
+- Validate employee account configurations.
+- Prepare for Windows client deployment and domain integration.
